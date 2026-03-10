@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "autoservice-bot"
+version = "1.0.0"
+description = "Telegram бот для автосервиса"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+pyTelegramBotAPI = "^4.14.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

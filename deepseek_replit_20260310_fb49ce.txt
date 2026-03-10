@@ -1,0 +1,12 @@
+language = "python3"
+run = "python main.py"
+
+[packager]
+language = "python3"
+
+[packager.features]
+packageSearch = true
+guessImports = true
+
+[nix]
+channel = "stable-22_11"
